@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# TensorFlow / Keras model files
+*.keras
+*.h5
+*.hdf5
+
+# Dataset folders
+Training/
+Testing/
+
+# KaggleHub downloaded files
+kagglehub/
+
+# Generated files
+prediction_history.csv
+Brain_Tumor_Report.pdf
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db

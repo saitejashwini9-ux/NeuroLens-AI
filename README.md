@@ -1,0 +1,250 @@
+# NeuroLens-AI 🧠
+
+## Explainable Brain MRI Tumor Classification
+
+NeuroLens-AI is a deep learning-based brain MRI classification application developed using TensorFlow and EfficientNetB0.
+
+The system analyzes brain MRI images and classifies them into four categories while providing model confidence, uncertainty estimation, image enhancement, and Explainable AI visualizations.
+
+The application includes an interactive Gradio dashboard and automatic PDF report generation.
+
+---
+
+## Key Features
+
+- Brain MRI classification
+- EfficientNetB0 transfer learning
+- CLAHE image enhancement
+- MRI image quality assessment
+- Test-Time Augmentation (TTA)
+- Monte Carlo Dropout uncertainty estimation
+- Grad-CAM++ Explainable AI
+- Suspicious-region visualization
+- Heatmap-based tumor localization
+- Prediction confidence
+- Prediction uncertainty
+- Prediction history
+- Automatic PDF report generation
+- Interactive Gradio dashboard
+
+---
+
+## MRI Classification Categories
+
+The model classifies brain MRI images into four categories:
+
+- Glioma
+- Meningioma
+- Pituitary Tumor
+- No Tumor
+
+---
+
+## Model Architecture
+
+The project uses EfficientNetB0 as the convolutional neural network backbone with ImageNet pretrained weights.
+
+The classification architecture includes:
+
+- EfficientNetB0 feature extraction
+- Global Average Pooling
+- Global Max Pooling
+- Feature concatenation
+- Batch Normalization
+- Lightweight attention mechanism
+- Fully connected layers
+- L2 regularization
+- Dropout
+- Softmax classification
+
+Input image size:
+
+**224 × 224 × 3**
+
+---
+
+## Deep Learning Pipeline
+
+
+Brain MRI
+    ↓
+MRI Quality Assessment
+    ↓
+CLAHE Enhancement
+    ↓
+Image Preprocessing
+    ↓
+EfficientNetB0
+    ↓
+Feature Extraction
+    ↓
+Attention Mechanism
+    ↓
+Classification
+    ↓
+Test-Time Augmentation
+    ↓
+Monte Carlo Dropout
+    ↓
+Prediction + Confidence
+    ↓
+Uncertainty Estimation
+    ↓
+Grad-CAM++ Visualization
+    ↓
+Suspicious Region Detection
+    ↓
+Tumor Localization
+    ↓
+PDF Report
+
+
+**Image Enhancement**
+
+CLAHE (Contrast Limited Adaptive Histogram Equalization) is applied to improve MRI image contrast before model inference.
+
+Test-Time Augmentation
+
+Test-Time Augmentation (TTA) generates predictions from multiple augmented versions of an MRI image.
+
+**The project uses:**
+
+Rotation
+Width shifting
+Height shifting
+Zoom
+Horizontal flipping
+
+The predictions are averaged to obtain the TTA prediction.
+
+Monte Carlo Dropout
+
+Monte Carlo Dropout is used to estimate prediction uncertainty.
+
+Multiple stochastic predictions are generated with dropout enabled during inference.
+
+The application calculates the mean prediction and prediction standard deviation.
+
+**Explainable AI**
+
+Grad-CAM++ is used to generate a heatmap showing image regions associated with the model prediction.
+
+The application also provides heatmap-based visualization and suspicious-region localization.
+
+**MRI Quality Assessment**
+
+The application performs basic MRI image quality checks using:
+
+Brightness
+Sharpness
+
+Sharpness is estimated using the variance of the Laplacian.
+
+**Gradio Application**
+
+The application provides an interactive Gradio dashboard where users can:
+
+Upload a brain MRI image
+Analyze the MRI
+View prediction probabilities
+View confidence
+View MRI quality information
+View the CLAHE-enhanced MRI
+View Grad-CAM++ visualization
+View tumor localization
+Generate a PDF report
+PDF Report
+
+**The application automatically generates a PDF report containing:**
+
+Diagnosis
+Confidence
+MRI quality
+Suspicious region percentage
+Prediction time
+Tumor information
+Model information
+Explainability information
+Medical disclaimer
+Dataset
+
+The project uses the Brain Tumor MRI Dataset downloaded using KaggleHub.
+
+**Dataset identifier:**
+
+masoudnickparvar/brain-tumor-mri-dataset
+
+The dataset contains separate training and testing directories.
+
+Technologies Used
+Python
+TensorFlow
+Keras
+EfficientNetB0
+OpenCV
+NumPy
+Pandas
+Scikit-learn
+Matplotlib
+Gradio
+ReportLab
+KaggleHub
+Model Evaluation
+
+**The project evaluates the model using:**
+
+Test loss
+Test accuracy
+Classification report
+Confusion matrix
+Per-class accuracy
+Installation
+
+**Clone the repository:**
+
+git clone https://github.com/YOUR-USERNAME/NeuroLens-AI.git
+
+Navigate to the project:
+
+cd NeuroLens-AI
+
+**Install the required packages:**
+
+pip install -r requirements.txt
+Running the Project
+
+Open:
+
+brain_tumor_detection.ipynb
+
+Run the notebook cells in order.
+
+The notebook downloads the dataset using KaggleHub, trains and evaluates the model, and launches the Gradio application.
+
+Project Structure
+NeuroLens-AI/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── brain_tumor_detection.ipynb
+│
+└── screenshots/
+
+**Medical Disclaimer**
+
+This project is developed for educational and research purposes only.
+
+The predictions generated by this application should not be considered a medical diagnosis or a substitute for professional medical advice.
+
+The system should not be used to make clinical decisions.
+
+Always consult a qualified healthcare professional for medical diagnosis and treatment decisions.
+
+**Author**
+
+Tejashwini
+
+MS Data Science
+
+Data Science | Machine Learning | Deep Learning | Computer Vision | Healthcare Analytics

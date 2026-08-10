@@ -202,7 +202,7 @@ Installation
 
 **Clone the repository:**
 
-git clone https://github.com/YOUR-USERNAME/NeuroLens-AI.git
+git clone https://github.com/saitejashwini9-ux/NeuroLens-AI.git
 
 Navigate to the project:
 

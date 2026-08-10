@@ -222,6 +222,7 @@ Run the notebook cells in order.
 The notebook downloads the dataset using KaggleHub, trains and evaluates the model, and launches the Gradio application.
 
 Project Structure
+
 NeuroLens-AI/
 
 │

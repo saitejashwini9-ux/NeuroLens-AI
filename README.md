@@ -226,6 +226,7 @@ Project Structure
 NeuroLens-AI/
 
 │
+
 ├── README.md
 
 ├── requirements.txt
@@ -235,6 +236,7 @@ NeuroLens-AI/
 ├── brain_tumor_detection.ipynb
 
 │
+
 └── screenshots/
 
 **Medical Disclaimer**

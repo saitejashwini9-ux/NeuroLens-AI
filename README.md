@@ -224,19 +224,12 @@ The notebook downloads the dataset using KaggleHub, trains and evaluates the mod
 Project Structure
 
 NeuroLens-AI/
-
 │
-
 ├── README.md
-
 ├── requirements.txt
-
 ├── .gitignore
-
 ├── brain_tumor_detection.ipynb
-
 │
-
 └── screenshots/
 
 **Medical Disclaimer**
